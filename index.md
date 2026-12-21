@@ -1,9 +1,9 @@
 ---
 layout: default
-title: JARVIS Career Agent — Public Documentation
+title: D.A.V.I.D. Career Agent — Public Documentation
 ---
 
-# JARVIS Career Agent
+# D.A.V.I.D. Career Agent
 
 Public documentation for a private, owner-operated career-management application by David Russell Meredith — The Meredith Collective, DTC, Colorado, United States.
 
