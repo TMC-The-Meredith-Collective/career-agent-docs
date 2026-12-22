@@ -1,10 +1,10 @@
 ---
 layout: default
-title: JARVIS Career Agent Privacy Policy
+title: D.A.V.I.D. Career Agent Privacy Policy
 permalink: /privacy/
 ---
 
-# JARVIS Career Agent Privacy Policy
+# D.A.V.I.D. Career Agent Privacy Policy
 
 **Effective date:** October 27, 2026
 
@@ -23,7 +23,7 @@ not establish that their live acceptance checks or a monitoring soak have passed
 
 ## Purpose and current availability
 
-JARVIS Career Agent is a private, single-owner career-management application intended to help its owner find steady employment and income. It organizes career evidence, job postings, resumes, applications, and follow-up activity. It is not offered for public registration or use by other people.
+D.A.V.I.D. Career Agent is a private, single-owner career-management application intended to help its owner find steady employment and income. It organizes career evidence, job postings, resumes, applications, and follow-up activity. It is not offered for public registration or use by other people.
 
 The application and its integrations are operated and verified in stages. This notice describes implemented data paths and identifies candidate functionality; publishing it or deploying the app does not establish that every integration is operational. Databricks application permissions, not LinkedIn sign-in, restrict access to the owner and authorized platform administrators.
 
@@ -199,7 +199,7 @@ archive schedule or deletion endpoint. Records and snapshots remain until the
 operator takes an approved action. Compression does not remove provider data or
 override deletion obligations.
 
-David Russell Meredith (Russ Meredith / Russypher) is responsible for administration and privacy requests. J.A.R.V.I.S. may assist with authorized administration, but every deletion by J.A.R.V.I.S. requires the owner's explicit permission. Permission to archive or compress is not permission to destroy source records. J.A.R.V.I.S. is not a separate legal operator, and this policy itself grants no technical privileges.
+David Russell Meredith (Russ Meredith / Russypher) is responsible for administration and privacy requests. D.A.V.I.D. may assist with authorized administration, but every deletion by D.A.V.I.D. requires the owner's explicit permission. Permission to archive or compress is not permission to destroy source records. D.A.V.I.D. is not a separate legal operator, and this policy itself grants no technical privileges.
 
 This career-record schedule does not authorize keeping provider-sourced data or credentials contrary to applicable law or provider requirements. Applicable deletion obligations take precedence, including LinkedIn's requirements for deletion of API data on request, account closure, or other specified events. The owner remains responsible for approving and completing required actions promptly.
 

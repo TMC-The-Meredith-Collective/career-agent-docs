@@ -1,4 +1,4 @@
-/* JARVIS Career Agent public docs: the dark JARVIS command-surface look.
+/* D.A.V.I.D. Career Agent public docs: the dark D.A.V.I.D. command-surface look.
    Fonts are self-hosted (SIL OFL, see assets/fonts/), so pages make no third-party requests. */
 
 @font-face {
@@ -28,7 +28,7 @@
 
 :root {
   color-scheme: dark;
-  /* JARVIS palette, shared with the Career Command Center. */
+  /* D.A.V.I.D. palette, shared with the Career Command Center. */
   --void: #08070d;
   --iris: #7f00ff;
   --iris-soft: #c8a6ff;

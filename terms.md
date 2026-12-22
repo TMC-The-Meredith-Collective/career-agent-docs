@@ -1,10 +1,10 @@
 ---
 layout: default
-title: JARVIS Career Agent Terms of Service
+title: D.A.V.I.D. Career Agent Terms of Service
 permalink: /terms/
 ---
 
-# JARVIS Career Agent Terms of Service
+# D.A.V.I.D. Career Agent Terms of Service
 
 **Effective date:** September 27, 2026
 
@@ -14,7 +14,7 @@ permalink: /terms/
 
 ## Scope
 
-JARVIS Career Agent is a private, single-owner career-management application. It is not offered as a service to the public, has no public registration, and does not create accounts for other people. Databricks application permissions are intended to restrict access to the owner.
+D.A.V.I.D. Career Agent is a private, single-owner career-management application. It is not offered as a service to the public, has no public registration, and does not create accounts for other people. Databricks application permissions are intended to restrict access to the owner.
 
 ## Current availability
 
